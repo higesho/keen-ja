@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コマンダー・キーン 日本語化パッチ — コマンダー・キーン 日本語化プロジェクト</title>
+<meta name="description" content="Commander Keen（コマンダー・キーン）を日本語で遊べるようにする、非公式のファンメイドパッチ。Steam 版の 5 作に対応。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="コマンダー・キーン 日本語化パッチ">
+<meta property="og:description" content="Commander Keen（コマンダー・キーン）を日本語で遊べるようにする、非公式のファンメイドパッチ。Steam 版の 5 作に対応。">
+<meta property="og:url" content="https://higesho.github.io/keen-ja/">
+<meta property="og:image" content="https://higesho.github.io/keen-ja/img/title.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="jpn" id="jpn"><div class="jpn-band"><a class="jpn-home" href="https://higesho.github.io/ja/">日本語化プロジェクト</a></div></header>
+<script src="https://higesho.github.io/ja/nav.js"></script>
+
+<main class="band">
+<section class="hero">
+<p class="sub">Commander Keen</p>
+<h1>コマンダー・キーン 日本語化パッチ</h1>
+<p class="tag">Steam 版の「Commander Keen」を日本語で遊べるようにする、非公式のファンメイドパッチです。
+収録されている 5 作に対応し、物語、会話、メニュー、ヘルプ、面の名前、終幕の場面を日本語にしました。
+ゲームのフォルダにファイルを置くだけで日本語になり、消せば英語に戻ります。</p>
+<p><a class="dl" href="https://github.com/higesho/keen-ja/releases/tag/keen-v1.0">ダウンロード（GitHub）</a></p>
+</section>
+
+<div class="text">
+<h2>どんなゲーム？</h2>
+<p>コマンダー・キーンは、id Software が開発し、Apogee が発売した横スクロールのアクションゲームです。1990年から 1991年にかけて発表されました。</p>
+<p>主人公は 8 歳の天才少年ビリー・ブレイズ。兄のフットボール用ヘルメットをかぶると、地球の守り手コマンダー・キーンになります。
+裏庭で作った宇宙船ビーンズ＆ベーコン・メガロケットに乗り、ポゴスティックで跳ね、光線銃を手に銀河の危機へ立ち向かいます。</p>
+<p>エピソード 1〜3 は「ヴォーティコンの侵略」の三部作です。エピソード 4 と 5 は「さよなら銀河！」の二部作で、影の種族シカディのたくらみを追います。</p>
+</div>
+
+<h2>画面</h2>
+<div class="shots">
+  <figure><img src="img/title.png" alt="エピソード 1 の題名の画面" loading="lazy"><figcaption>エピソード 1 の題名</figcaption></figure>
+  <figure><img src="img/story.png" alt="ビリー・ブレイズの物語を日本語で読む画面" loading="lazy"><figcaption>物語</figcaption></figure>
+  <figure><img src="img/yorp.png" alt="ヨープの像に触れて頭の中に声が響く場面" loading="lazy"><figcaption>エピソード 1 ヨープの像</figcaption></figure>
+  <figure><img src="img/end2.png" alt="ヴォーティコン母船を離れる宇宙船と日本語の文章" loading="lazy"><figcaption>エピソード 2 の終幕</figcaption></figure>
+  <figure><img src="img/boss.png" alt="モーティマーに呼びかけるキーンのせりふ" loading="lazy"><figcaption>エピソード 3 の対決</figcaption></figure>
+  <figure><img src="img/title4.png" alt="エピソード 4 の題名の画面" loading="lazy"><figcaption>エピソード 4 の題名</figcaption></figure>
+  <figure><img src="img/intro4.png" alt="夜の裏庭を背景に日本語の文章が奥へ流れる冒頭" loading="lazy"><figcaption>エピソード 4 の冒頭</figcaption></figure>
+  <figure><img src="img/elder.png" alt="助けた評議員が礼を述べる場面" loading="lazy"><figcaption>エピソード 4 評議員の救出</figcaption></figure>
+  <figure><img src="img/status.png" alt="現在地や得点を日本語で示す状態画面" loading="lazy"><figcaption>状態画面</figcaption></figure>
+  <figure><img src="img/title5.png" alt="エピソード 5 の題名の画面" loading="lazy"><figcaption>エピソード 5 の題名</figcaption></figure>
+  <figure><img src="img/tunnel.png" alt="防衛トンネルに入るときの日本語の文" loading="lazy"><figcaption>エピソード 5 防衛トンネル</figcaption></figure>
+  <figure><img src="img/end5.png" alt="家族とアイスクリームを食べる終幕の場面" loading="lazy"><figcaption>エピソード 5 の終幕</figcaption></figure>
+</div>
+
+<div class="text">
+<h2>入れ方</h2>
+<ol>
+<li>ダウンロードした <code>CommanderKeen_JP.zip</code> を展開します。<code>base1</code> から <code>base5</code> までの 5 つのフォルダが出てきます。</li>
+<li>5 つのフォルダを、ゲームのフォルダ（<code>Keen 1.bat</code> があるフォルダ）にそのままコピーします。それぞれの <code>base</code> フォルダに <code>winmm.dll</code> が 1 つずつ入ります。Steam のライブラリで Commander Keen を右クリックし、「管理」→「ローカルファイルを閲覧」を選ぶと、ゲームのフォルダが開きます。</li>
+<li>いつもどおり Steam から起動します。</li>
+</ol>
+<p>ゲームのファイルは書き換えません。日本語にしたデータは <code>%LOCALAPPDATA%\CommanderKeen_JP</code> に作ります。</p>
+
+<h2>外し方</h2>
+<p><code>base1</code> から <code>base5</code> に入れた <code>winmm.dll</code> を消します。英語に戻ります。
+セーブデータは英語版と共通です。</p>
+
+<h2>遊ぶときの注意</h2>
+<ul>
+<li>キーの割り当ては英語版と同じです。終了の確認では、画面に出ている英字のキーを押します。</li>
+<li>銀河標準文字の看板は、読み解いて楽しむものなので元のままです。</li>
+<li>題名のロゴ、スタッフの名前、会社名と住所、背景の一部の看板は英字のままです。</li>
+<li>注文案内は発売当時の文章を訳したものです。</li>
+<li>確かめたのは Steam 版に同梱の DOSBox 0.71 です。窓表示で確認しました。全画面表示は未確認です。</li>
+<li>パッチは DOSBox とゲームの中の必要な場所を起動のたびに探します。見つからない場合は何もせず、英語のまま起動します。DOSBox-X、DOSBox Staging などでは動きません。</li>
+</ul>
+
+<h2>更新の記録</h2>
+<ul>
+<li>v1.0（2026-12-24）: 最初の公開。</li>
+</ul>
+
+<h2>ご意見・誤訳の報告</h2>
+<p>誤訳や不自然な訳に気づいたら、<a href="https://github.com/higesho/keen-ja/issues">GitHub の Issues</a> で教えてください。</p>
+
+<h2>クレジット</h2>
+<ul>
+<li>このパッチの使用は自己責任でお願いします。</li>
+<li>文字の表示には、東雲フォント（古川泰之 / efont、パブリックドメイン）、美咲フォント（Copyright(C) 2002-2021 Num Kadoma）の美咲ゴシック第2、BIZ UDゴシック（Copyright 2022 The BIZ UDGothic Project Authors、SIL Open Font License 1.1）を使っています。</li>
+<li>配布物に原作のプログラムやデータは入っていません。</li>
+</ul>
+</div>
+</main>
+
+<footer class="foot"><div class="band">
+  <p>非公式のファン翻訳です。開発元・販売元とは関係ありません。</p>
+  <p>Commander Keen の権利は原作の権利者にあります。ゲームの画像・文章の権利は原作の権利者にあります。</p>
+</div></footer>
+</body>
+</html>
