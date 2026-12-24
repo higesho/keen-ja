@@ -56,7 +56,7 @@ code { background: #1e1e3a; padding: 1px 6px; border-radius: 3px; font-size: 0.9
 .titles li { background: var(--panel); border: 1px solid var(--line); display: flex; flex-direction: column; }
 .titles li.ready { border-color: var(--cyan); }
 .titles .thumb { display: block; aspect-ratio: 4 / 3; background: #000; border-bottom: 1px solid var(--line); overflow: hidden; }
-.titles .thumb img { width: 100%; height: 100%; object-fit: fill; image-rendering: pixelated; display: block; }
+.titles .thumb img { width: 100%; height: 100%; object-fit: fill; image-rendering: auto; display: block; }
 .titles .thumb.none { display: flex; align-items: center; justify-content: center; color: #3a3a6a; font-size: 3rem; font-weight: bold; font-family: Georgia, "Times New Roman", serif; }
 .titles .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
 .titles .name { font-weight: bold; font-size: 1.05rem; }
@@ -71,7 +71,7 @@ code { background: #1e1e3a; padding: 1px 6px; border-radius: 3px; font-size: 0.9
 /* 画面 */
 .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 16px 0; }
 .shots figure { margin: 0; background: #000; border: 1px solid var(--line); }
-.shots img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: fill; image-rendering: pixelated; }
+.shots img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: fill; image-rendering: auto; }
 .shots figcaption { padding: 6px 10px; font-size: 0.88rem; color: var(--muted); }
 .waw { margin: 16px 0; max-width: 600px; background: #000; border: 1px solid var(--line); }
 .waw img { display: block; width: 100%; height: auto; }
